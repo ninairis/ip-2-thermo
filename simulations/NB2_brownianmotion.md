@@ -48,7 +48,7 @@ Als model gaan we uit van een deel van het volume van een fietsband die onder ee
 ```
 
 ```{solution} ex-recap-1
-### YOUR CODE HERE ###
+Uit de ideale gaswet $pV = Nk_BT$ volgt dat $\frac{V}{N} = \frac{k_BT}{p}$ waarbij $\frac{V}{N}$ gelijk staat aan $V_{molecuul}$. $V_{molecuul} = \frac{k_BT}{p} = \frac{1.38 \times 10^-23 \times 293}{1.0 \times 10^6} =$ (ongeveer) $4.0 \times 10^-27$. En $\sqrt[3]{4.0 \times 10^-27} = 1.6 \times 10^-9$ m, oftewel $1.6$ nm.
 ```
 
 De simulatie die we gaan maken bevat maar twee dimensies. We kunnen het oppervlak per deeltje in deze simulatie daarom kiezen als het zojuist berekende $V_\text{molecuul}^{2/3}$.
@@ -68,7 +68,7 @@ Ook deze heb je hierna nodig.
 ```
 
 ```{solution} ex-recap-2
-### YOUR CODE HERE ###
+$v = \sqrt{2k_BT}{m}
 ```
 
 ```{exercise} Radius
